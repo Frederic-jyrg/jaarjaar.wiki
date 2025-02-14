@@ -34,7 +34,7 @@ Example, a preset is set to 100 lines, but writers updated to more lines, democr
 
 Or, a maximum number of lines criterion is also set. Examples: War and Peace, Tolstoy, 365 chapters, 587287 words, “Baby Shoes” by Hemingway, six-word story.
 
-Developent:
+Development:
 https://github.com/Frederic-jyrg/jaarjaar
 
 Reference: https://en.wikipedia.org/wiki/Consequences_(game)
