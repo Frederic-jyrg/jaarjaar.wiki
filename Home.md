@@ -2,9 +2,9 @@ Welcome to the jaarjaar wiki!
 
 An online story written by everybody. <br>
 
-A mixed story.
+A mixed story ?
 
-Various topics: <br>
+Various topics? <br>
 * novel/fiction
 * technical/science (findings, compains, claims...)
 * testimony/historical/life events
