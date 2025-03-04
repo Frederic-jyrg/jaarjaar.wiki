@@ -37,5 +37,8 @@ Or, a maximum number of lines criterion is also set. Examples: War and Peace, To
 Development:
 https://github.com/Frederic-jyrg/jaarjaar
 
+Online Prototype Lock-down Story (keeps entries):
+http://haka.pythonanywhere.com/
+
 Reference: https://en.wikipedia.org/wiki/Consequences_(game)
 
