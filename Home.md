@@ -20,6 +20,8 @@ Hearing/writing disabled <br>
 transcript from microhone <br>
 free public writing <br>
 
+[more jaarjaar wiki](https://github.com/Frederic-jyrg/Frederic-jyrg.github.io/wiki)
+
 # Technical
 
 ****_Lockdown story writing online_****
@@ -36,8 +38,6 @@ Or, a maximum number of lines criterion is also set. Examples: War and Peace, To
 
 Development:
 https://github.com/Frederic-jyrg/jaarjaar
-
-[more wiki:](https://github.com/Frederic-jyrg/Frederic-jyrg.github.io/wiki)
 
 Online Prototype Lock-down Story (keeps entries):
 http://haka.pythonanywhere.com/
